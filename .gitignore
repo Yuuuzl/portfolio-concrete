@@ -1,0 +1,22 @@
+# Environment
+.env
+.env.local
+.env.staging
+.env.prod
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/settings.json
+
+# Logs and cache
+*.log
+web/application/files/cache/*
+web/application/files/tmp/*
+
+# User uploads (opsional jika konten tidak ingin di-versioning)
+web/application/files/*
+
+# Dependency artifacts
+vendor/
+node_modules/
